@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111126">
+  <meta name="description" content="Una aventura de 24 días creada con amor para Sam.">
+  <title>SAM QUEST | 24 días para ti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Sam Quest inicio">
+        <span class="brand-icon">♥</span>
+        <span>SAM<span class="brand-accent">QUEST</span></span>
+      </a>
+      <div class="top-status"><span class="status-dot"></span> LOVE MODE ACTIVADO</div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">✦ UNA AVENTURA HECHA PARA TI ✦</p>
+        <h1>¡Hola, <span>Sam</span>!</h1>
+        <p class="hero-text">He preparado 24 pequeñas misiones para recordarte lo especial que eres para mí. ¿Listo para jugar?</p>
+        <button class="primary-button" id="startButton">COMENZAR AVENTURA <span>➜</span></button>
+      </div>
+      <div class="hero-art" aria-label="Corazón pixelado decorativo">
+        <div class="pixel-heart">♥</div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <span class="floating-pixel p1">✦</span><span class="floating-pixel p2">♥</span>
+        <span class="floating-pixel p3">✧</span>
+        <div class="art-caption">PLAYER 1: SAM</div>
+      </div>
+    </section>
+
+    <section class="stats-panel" aria-label="Progreso del calendario">
+      <div class="stat-label"><span>♥</span> TU PROGRESO</div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-count"><strong id="progressCount">0/24</strong><span>misiones descubiertas</span></div>
+    </section>
+
+    <section class="calendar-section" id="calendar">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ELIGE TU PRÓXIMA RECOMPENSA</p>
+          <h2>Mapa de misiones <span>✦</span></h2>
+        </div>
+        <div class="calendar-tools"><div class="legend"><span><i class="legend-open"></i> Disponible</span><span><i class="legend-locked"></i> Bloqueada</span></div></div>
+      </div>
+      <div class="calendar-grid" id="calendarGrid"></div>
+      <p class="calendar-note">Una nueva misión se desbloquea cada día. ¡Vuelve mañana para continuar la aventura! ♥</p>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-heart">♥</div>
+      <p>Hecho con mucho amor, solo para ti, Sam.</p>
+      <span>ENDLESS LOVE · DECEMBER QUEST</span>
+    </footer>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <section class="reward-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Cerrar">×</button>
+      <div class="modal-topline"><span id="modalDay">MISIÓN 01</span><span class="reward-tag" id="modalType">RECOMPENSA</span></div>
+      <div class="modal-icon" id="modalIcon">💌</div>
+      <p class="eyebrow" id="modalEyebrow">NUEVA RECOMPENSA</p>
+      <h2 id="modalTitle">Una sorpresa para ti</h2>
+      <div class="modal-content" id="modalContent"></div>
+      <div class="modal-actions" id="modalActions"></div>
+      <p class="modal-signature">Con amor, tu compañera de aventuras ♥</p>
+      <audio id="spotifyAudio" preload="metadata"></audio>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
